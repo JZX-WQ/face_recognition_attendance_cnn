@@ -1,0 +1,25 @@
+# 不提交训练图片
+TrainingImage/
+TrainingImageLabel/
+
+# 不提交考勤记录
+Attendance/
+
+# 不提交模型文件
+model/
+*.h5
+*.ckpt
+*.tflite
+*.pkl
+*.yml
+
+# 不提交 OpenCV 模型
+shape_predictor_68_face_landmarks.dat
+haarcascade_frontalface_default.xml
+
+# 不提交 Python 缓存
+__pycache__/
+*.pyc
+
+# 不提交任何 CSV 数据
+*.csv
